@@ -16,7 +16,7 @@ Open to collaborating on full-stack applications, developer tools, and applied A
 
 ---
 
-## Selected engineering projects
+## Projects
 
 ### [Readify India — Multi-Tenant Booking Platform](https://github.com/ak4631/readify-india-multitenant)
 
